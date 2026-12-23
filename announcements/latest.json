@@ -4,7 +4,7 @@
     "version": "1",
     "closeable": true,
     "variant": "standard",
-    "expires": "2020-01-01T00:00:00Z",
+    "expires": "2027-01-15T00:00:00Z",
     "message": "For conversion, you can now drop an MKV file and the tool will show available subtitle tracks to extract and convert. Give it a try!",
     "level": "info"
   }
